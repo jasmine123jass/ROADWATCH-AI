@@ -8,12 +8,13 @@ from pathlib import Path
 
 import pandas as pd
 import requests
+import os
 import streamlit as st
 from PIL import Image, ImageDraw, ImageFont
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DB_PATH = BASE_DIR / "pothole_database.db"
-API_URL = "http://127.0.0.1:8000"
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8000").rstrip("/")
 
 st.set_page_config(
     page_title="ROADWATCH AI | Pothole Intelligence",
