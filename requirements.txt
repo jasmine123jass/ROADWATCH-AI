@@ -1,5 +1,10 @@
-streamlit
-ultralytics==8.4.213
-opencv-python-headless==4.10.0.84
-pillow
+streamlit==1.50.0
+fastapi
+uvicorn[standard]
+python-multipart
+requests
 pandas
+Pillow
+opencv-python-headless
+ultralytics==8.4.230
+reportlab
